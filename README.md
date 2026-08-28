@@ -25,6 +25,7 @@ This list will not be fully comprehensive and will change as DevSecOps matures. 
   - [Automation](#automation)
   - [Hunting](#hunting)
   - [Testing](#testing)
+  - [AI Code Guard](https://github.com/sarzho33-design/AI-CODE-GUARD) - GitHub Action that scans pull requests for security vulnerabilities in AI-generated and modified code, with deterministic checks and optional evidence-gated AI analysis. 
   - [Alerting](#alerting)
   - [Threat Intelligence](#threat-intelligence)
   - [Attack Modeling](#attack-modeling)
